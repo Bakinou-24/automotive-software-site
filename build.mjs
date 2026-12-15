@@ -50,7 +50,6 @@ function nav(active='', prefix=''){ return `
     <a href="${prefix}index.html#catalog" class="${active==='catalog'?'active':''}">Software</a>
     <a href="${prefix}index.html#how">How to buy</a>
     <a href="${prefix}index.html#contact">Contact</a>
-    <a class="nav-cta" href="${WA}" target="_blank" rel="noopener">WhatsApp</a>
   </nav>
 </header>`; }
 function footer(prefix=''){ return `
