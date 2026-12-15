@@ -317,6 +317,6 @@ h3{font-size:1.1rem}
 .usdt-qr{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fbfdff}
 .usdt-qr-label{font-weight:800;color:var(--navy);margin-bottom:10px;font-size:.9rem}
 .usdt-qr-img{display:block;width:180px;max-width:100%;height:auto;margin:0 auto 12px;border-radius:8px;background:#fff;padding:8px;border:1px solid #e6edf5}
-.usdt-qr .wallet-row{align-items:flex-start}
-.usdt-qr .wallet-row code{font-size:.72rem}
+.usdt-qr .wallet-row{align-items:stretch}
+.usdt-qr .wallet-row code{font-size:.72rem;white-space:normal;word-break:break-all;overflow:visible;padding:10px}
 @media (max-width: 700px){.usdt-qr-grid{grid-template-columns:1fr}.panel-actions .btn,.hero-actions .btn{flex:1 1 100%}}
