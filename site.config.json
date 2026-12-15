@@ -1,0 +1,32 @@
+{
+  "brand": "Automotive Software",
+  "tagline": "Professional automotive software solutions",
+  "currency": {
+    "eurToUsd": 1.08
+  },
+  "contacts": {
+    "whatsapp": "https://wa.me/message/WT6UZTLFOUE5E1",
+    "telegram": "https://t.me/AutomotivesoftwareSolutions",
+    "whatsappLabel": "WhatsApp",
+    "telegramLabel": "Telegram"
+  },
+  "payments": {
+    "usdt": {
+      "trc20": "TAQkmSUh9RWrJoXCq8vCxQyXdJArWZsAiZ",
+      "erc20": "0xCbd7DbEA98aDfD8962255b1bd38f80b04348FdD1"
+    },
+    "paypal": "",
+    "card": "https://api.norpo.io/pay/inv_907cfc455e",
+    "cardLinksBySlug": {}
+  },
+  "discounts": {
+    "default": 35,
+    "bySlug": {
+      "4-professional-automotive-softwares-price-of-1": 20,
+      "hp-tuners-1080-files-pack-promo": 20,
+      "ecu-bin-unlocker-professional-automotive-file-tool": 25,
+      "pedrosoft-v6-professional-ecu-solutions-suite": 25,
+      "dst-vag-immo-tool": 25
+    }
+  }
+}

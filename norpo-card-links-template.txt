@@ -1,0 +1,45 @@
+# Paste your Norpo per-product card payment links here.
+# Format: slug = https://api.norpo.io/pay/...
+# (One per line. Leave blank or delete lines you do not have yet.)
+
+hptuners-converters-offline-files-editor-2026 =  # $105.30 USD / €97.50 EUR / 105.30 USDT
+software-tools-for-gpec2-2a-3-4lm-ecu-s-to-perform-obd-unlock-patch =  # $84.24 USD / €78.00 EUR / 84.24 USDT
+tesla-16v-battery-repair-tool =  # $84.24 USD / €78.00 EUR / 84.24 USDT
+simos-ecu-patcher-for-pcr2-1-simos-10-and-simos-11-immo-off =  # $59.67 USD / €55.25 EUR / 59.67 USDT
+dst-vag-immo-tool =  # $129.60 USD / €120.00 EUR / 129.60 USDT
+idecoder-4-5-latest-version =  # $28.08 USD / €26.00 EUR / 28.08 USDT
+dsg-tcu-eeprom-modification-software-for-immo-status-vin-and-powerclass =  # $62.48 USD / €57.85 EUR / 62.48 USDT
+autochips-gm-1-87-black =  # $84.24 USD / €78.00 EUR / 84.24 USDT
+gm-bcm-flasher-for-chevrolet-and-holden-vehicles =  # $62.48 USD / €57.85 EUR / 62.48 USDT
+toyota-global-techstream-plus-gts-offline-mode-features-and-limitations =  # $59.67 USD / €55.25 EUR / 59.67 USDT
+software-gm-ecu-flasher =  # $59.67 USD / €55.25 EUR / 59.67 USDT
+dps-files-v2-1-1-for-gm-techline-data =  # $84.24 USD / €78.00 EUR / 84.24 USDT
+software-fca-gf-immo-toolx =  # $59.67 USD / €55.25 EUR / 59.67 USDT
+sid212-sid212-evo-ecu-flasher-vbf-bin-flash-j2534-map-tool =  # $65.29 USD / €60.45 EUR / 65.29 USDT
+opel-insignia-instrument-cluster-repair-tool =  # $21.06 USD / €19.50 EUR / 21.06 USDT
+renolink-original-v2-14-update-support-for-our-customers-renault-dacia =  # $44.23 USD / €40.95 EUR / 44.23 USDT
+gm-mcvm-utility-t87-t87a-t93-solenoid-data-read-write-j2534-tool =  # $52.65 USD / €48.75 EUR / 52.65 USDT
+psa-engine-ecu-encode-pin-code-reader =  # $24.57 USD / €22.75 EUR / 24.57 USDT
+bmw-damos-a2l-ols-collection-2-19-gb-edc15-edc16-edc17-ms43-msd80-more =  # $58.27 USD / €53.95 EUR / 58.27 USDT
+cas3-c3-editor-dme-isn-reader-key-tool =  # $30.19 USD / €27.95 EUR / 30.19 USDT
+honda-petrol-ecu-file-collection-accord-civic-cr-v-and-acura-calibrations-2019 =  # $51.25 USD / €47.45 EUR / 51.25 USDT
+techstream-keygen-v2-0 =  # $73.71 USD / €68.25 EUR / 73.71 USDT
+ecu-tuning-solution-new-version-v1-02 =  # $105.30 USD / €97.50 EUR / 105.30 USDT
+hpt-eeditor-2026-new-version =  # $105.30 USD / €97.50 EUR / 105.30 USDT
+protune-performance-checksum-tool =  # $44.23 USD / €40.95 EUR / 44.23 USDT
+hp-tuners-latest-version-available =  # $105.30 USD / €97.50 EUR / 105.30 USDT
+dashtoylex-full-customer-guide =  # $73.71 USD / €68.25 EUR / 73.71 USDT
+xdecoder-latest-version =  # $37.21 USD / €34.45 EUR / 37.21 USDT
+ecu-bin-unlocker-professional-automotive-file-tool =  # $324.00 USD / €300.00 EUR / 324.00 USDT
+remochips-laboratory-functions =  # $91.26 USD / €84.50 EUR / 91.26 USDT
+svedit-v1-1-38-3-professional-multi-brand-ecu-firmware-editor =  # $105.30 USD / €97.50 EUR / 105.30 USDT
+hp-tuners-1080-files-pack-promo =  # $103.68 USD / €96.00 EUR / 103.68 USDT
+ford-ems-master-2026-professional-ecu-solutions =  # $70.20 USD / €65.00 EUR / 70.20 USDT
+brasilfile-calculadora-all-in-one-automotive-solutions =  # $56.16 USD / €52.00 EUR / 56.16 USDT
+airbag-crash-killer-professional-srs-ecu-solutions =  # $70.20 USD / €65.00 EUR / 70.20 USDT
+pq46-pq47-ccm-ksg-immo-wizard =  # $42.12 USD / €39.00 EUR / 42.12 USDT
+4-professional-automotive-softwares-price-of-1 =  # $112.32 USD / €104.00 EUR / 112.32 USDT
+pedrosoft-v6-professional-ecu-solutions-suite =  # $162.00 USD / €150.00 EUR / 162.00 USDT
+software-kia-hyundai-immo-off =  # $70.20 USD / €65.00 EUR / 70.20 USDT
+software-nissan-hitachi-denso-immo-off =  # $70.20 USD / €65.00 EUR / 70.20 USDT
+software-ds-invicto-suzuki-ecu-dtc-solution =  # $84.24 USD / €78.00 EUR / 84.24 USDT
