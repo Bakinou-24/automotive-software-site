@@ -92,12 +92,18 @@ function footer(prefix=''){ return `
         <li><a href="${prefix}terms.html">Terms of Service</a></li>
         <li><a href="${prefix}privacy.html">Privacy Policy</a></li>
         <li><a href="${prefix}refund.html">Refund Policy</a></li>
+        <li><a href="${prefix}delivery.html">Delivery &amp; Support</a></li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
     <span>© 2026 Automotive Software. All rights reserved.</span>
     <span>Payments: USDT (TRC20/ERC20) • Visa/Mastercard • PayPal</span>
+  </div>
+  <div class="footer-trust">
+    <span>Digital products</span>
+    <span>Remote installation (TeamViewer / AnyDesk)</span>
+    <span>Worldwide support</span>
   </div>
 </footer>
 <div class="float-contact">
@@ -411,6 +417,39 @@ ${nav('home','')}
       <details class="faq-item"><summary>Can you help me choose the right software?</summary><p>Yes. Contact us on WhatsApp or Telegram and tell us your vehicle/ECU/task. We'll recommend the right tool.</p></details>
     </div>
   </section>
+  <section class="section alt" id="policies">
+    <div class="section-head center">
+      <div class="eyebrow">Trust &amp; policies</div>
+      <h2>Clear policies, professional service</h2>
+      <p>Everything you need to know before you order — no surprises.</p>
+    </div>
+    <div class="trust-grid">
+      <a class="trust-card" href="privacy.html">
+        <div class="trust-icon">🔒</div>
+        <h3>Privacy Policy</h3>
+        <p>Your data stays private. We only use the details you share to process your order and support you.</p>
+        <span class="trust-link">Read policy →</span>
+      </a>
+      <a class="trust-card" href="refund.html">
+        <div class="trust-icon">↩️</div>
+        <h3>Refund Policy</h3>
+        <p>Fair and transparent rules for digital products, with support-first resolution for any issue.</p>
+        <span class="trust-link">Read policy →</span>
+      </a>
+      <a class="trust-card" href="delivery.html">
+        <div class="trust-icon">⚡</div>
+        <h3>Delivery &amp; Support</h3>
+        <p>Digital delivery after payment confirmation, plus remote installation via TeamViewer or AnyDesk.</p>
+        <span class="trust-link">Read policy →</span>
+      </a>
+      <a class="trust-card" href="terms.html">
+        <div class="trust-icon">🛡️</div>
+        <h3>Secure Payments</h3>
+        <p>Pay with USDT (TRC20/ERC20), Visa/Mastercard, or PayPal on request through our approved channels.</p>
+        <span class="trust-link">Read terms →</span>
+      </a>
+    </div>
+  </section>
   <section class="section contact-section" id="contact">
     <div class="contact-card">
       <div>
@@ -439,10 +478,55 @@ function simplePage(title, heading, bodyHtml){ return `${head(`${title} | Automo
 
 for (const p of items){ fs.writeFileSync(path.join(root,'products',`${p.slug}.html`), productPage(p)); }
 fs.writeFileSync(path.join(root,'index.html'), indexPage());
-const terms = simplePage('Terms of Service','Terms of Service', `<p>By purchasing from Automotive Software, you agree to the following terms.</p><h2>Products & services</h2><p>We provide digital automotive software products and related remote installation/support services. Product details and compatibility are listed on each product page.</p><h2>Orders & payment</h2><p>Orders are confirmed after payment is received. Available payment methods are shown on our website (USDT TRC20/ERC20, card by arrangement, and PayPal when available).</p><h2>Delivery</h2><p>Digital products are delivered after payment confirmation via the contact method used for the order (WhatsApp/Telegram as agreed).</p><h2>Support</h2><p>We offer remote installation and technical support via TeamViewer or AnyDesk where applicable. Please contact us with your order details for assistance.</p><h2>Acceptable use</h2><p>You are responsible for using the software in compliance with applicable laws and regulations in your country or region.</p><h2>Contact</h2><p>For questions, contact us on <a href="${WA}" target="_blank" rel="noopener">WhatsApp</a> or <a href="${TG}" target="_blank" rel="noopener">Telegram</a>.</p>`);
-const privacy = simplePage('Privacy Policy','Privacy Policy', `<p>We respect your privacy and keep your information confidential.</p><h2>Information we collect</h2><p>We may collect information you provide when contacting us or placing an order, such as your name, contact details, and order/payment information.</p><h2>How we use information</h2><p>We use your information to process orders, deliver products, provide support, and communicate with you about your purchase.</p><h2>Payments</h2><p>Payments may be handled through third-party providers or crypto networks depending on the method you choose. We do not store full card details on this website.</p><h2>Sharing</h2><p>We do not sell your personal information. We only share information when necessary to complete your order or provide support.</p><h2>Contact</h2><p>For privacy questions, contact us on <a href="${WA}" target="_blank" rel="noopener">WhatsApp</a> or <a href="${TG}" target="_blank" rel="noopener">Telegram</a>.</p>`);
-const refund = simplePage('Refund Policy','Refund Policy', `<p>We want customers to be satisfied with their purchase. Please read this policy before ordering.</p><h2>Digital products</h2><p>Because our products are digital software, refunds are generally not available once the software has been delivered, downloaded, or activated.</p><h2>When a refund may be considered</h2><ul class="check-list"><li>You were charged but did not receive the product.</li><li>The product delivered is materially different from the description.</li><li>We cannot provide a working solution after reasonable support attempts.</li></ul><h2>Support first</h2><p>If you have an issue, contact us first. We offer remote installation and technical support via TeamViewer/AnyDesk and will do our best to resolve the problem.</p><h2>How to request help</h2><p>Contact us on <a href="${WA}" target="_blank" rel="noopener">WhatsApp</a> or <a href="${TG}" target="_blank" rel="noopener">Telegram</a> with your order details and issue.</p>`);
+const UPDATED = 'December 2026';
+function legalIntro(text){ return `<span class="legal-updated">Last updated: ${UPDATED}</span><p>${text}</p>`; }
+
+const terms = simplePage('Terms of Service','Terms of Service', legalIntro('These terms apply to every purchase made from Automotive Software. By ordering, you confirm that you have read and accepted them.') + `
+<h2>Products &amp; services</h2><p>We sell digital automotive software and provide related remote installation and technical support. Product details, supported brands and compatibility notes are listed on each product page.</p>
+<h2>Orders &amp; payment</h2><p>An order is confirmed once payment is received and verified. Accepted methods: USDT (TRC20/ERC20), Visa/Mastercard through a secure payment link, and PayPal on request. Prices are shown in USD on each product page.</p>
+<h2>Pricing &amp; discounts</h2><p>Displayed prices already include the discount shown on the product page. We may change prices or promotions at any time; the price confirmed at checkout applies to your order.</p>
+<h2>Delivery</h2><p>Digital products are delivered after payment confirmation through the contact channel used for the order (WhatsApp or Telegram). Optional remote installation is arranged by appointment.</p>
+<h2>Licence &amp; acceptable use</h2><p>You receive the right to use the software for your own professional activity. You must not resell, redistribute or share the files without our written permission. You are responsible for using the software in compliance with the laws and licensing rules of your country.</p>
+<h2>Support</h2><p>We provide installation assistance and technical support via TeamViewer or AnyDesk where applicable. Contact us with your order details and a clear description of the issue.</p>
+<h2>Liability</h2><p>Software is provided as described on its product page. We are not responsible for damage caused by incorrect use, by modifying files without a backup, or by using the software on unsupported hardware.</p>
+<h2>Changes</h2><p>We may update these terms. The latest version is always published on this page.</p>
+<h2>Contact</h2><p>Questions about these terms? <a href="${WA}" target="_blank" rel="noopener">WhatsApp</a> or <a href="${TG}" target="_blank" rel="noopener">Telegram</a>.</p>`);
+
+const privacy = simplePage('Privacy Policy','Privacy Policy', legalIntro('We respect your privacy. This page explains which information we collect, why we collect it, and how you can contact us about it.') + `
+<h2>Information we collect</h2><ul class="check-list"><li>Contact details you send us (name, WhatsApp/Telegram handle, email if provided).</li><li>Order details: product name, amount, and payment proof such as a transaction ID.</li><li>Technical details you choose to share for support (vehicle, ECU, error messages, screenshots).</li></ul>
+<h2>How we use your information</h2><p>Only to process your order, deliver the software, provide installation and technical support, and answer your questions. We do not sell or rent your data.</p>
+<h2>Payments</h2><p>Crypto payments are made directly on the blockchain and are publicly visible by nature. Card payments are processed by an external payment provider on their own secure page; we never see or store your full card number. PayPal payments are handled by PayPal.</p>
+<h2>Data retention</h2><p>We keep order records only as long as needed to provide support, handle refund requests, and meet accounting obligations. You can ask us to delete your personal data when it is no longer required.</p>
+<h2>Sharing</h2><p>We share information only with the providers needed to complete your order (for example a card processor) or when required by law.</p>
+<h2>Cookies &amp; third parties</h2><p>This website does not use advertising or tracking cookies. It loads fonts from Google Fonts, and QR codes are generated by an external QR service; those providers may receive your IP address as part of the request.</p>
+<h2>Security</h2><p>We use secure channels and limit access to order information. No system is completely immune to risk, so please avoid sending sensitive data that is not needed for your order.</p>
+<h2>Your rights</h2><p>You can ask to access, correct or delete the personal information we hold about you. Contact us and we will respond as quickly as possible.</p>
+<h2>Changes</h2><p>If this policy changes, the updated version will be published on this page with a new date.</p>
+<h2>Contact</h2><p>Privacy questions: <a href="${WA}" target="_blank" rel="noopener">WhatsApp</a> or <a href="${TG}" target="_blank" rel="noopener">Telegram</a>.</p>`);
+
+const refund = simplePage('Refund Policy','Refund Policy', legalIntro('We want every customer to be satisfied. Because our products are digital, this policy explains clearly when a refund is possible and how to request one.') + `
+<h2>Digital products</h2><p>Our products are digital software delivered electronically. Once the files have been delivered, downloaded or activated, the purchase is generally final.</p>
+<h2>Before you order</h2><p>Please check the product page carefully and contact us if you are unsure about compatibility. We are happy to confirm the right tool for your vehicle, ECU or task before you pay.</p>
+<h2>When a refund may be approved</h2><ul class="check-list"><li>You paid but never received the product or access details.</li><li>The delivered product is materially different from its description.</li><li>We cannot provide a working solution after reasonable remote support attempts.</li><li>You were charged twice for the same order by mistake.</li></ul>
+<h2>When a refund is not available</h2><ul class="check-list"><li>The software has already been delivered and activated successfully.</li><li>The issue comes from unsupported hardware, a wrong file choice confirmed by you, or incorrect use.</li><li>You changed your mind after delivery.</li><li>The request is made long after delivery without any prior support contact.</li></ul>
+<h2>How to request a refund</h2><p>Contact us within 7 days of purchase on <a href="${WA}" target="_blank" rel="noopener">WhatsApp</a> or <a href="${TG}" target="_blank" rel="noopener">Telegram</a> with: your order/product name, payment proof (transaction ID or receipt), and a short description of the problem. Screenshots or a short video help us resolve it faster.</p>
+<h2>Support first</h2><p>Most issues are solved remotely. Before any refund decision we will try to fix the problem with you via TeamViewer or AnyDesk.</p>
+<h2>Processing</h2><p>Approved refunds are usually processed within 5-10 business days. Crypto refunds are sent to the same wallet address used for payment, minus network fees where applicable. Card refunds are returned through the original payment provider.</p>
+<h2>Chargebacks</h2><p>Please contact us before opening a payment dispute. A chargeback opened without contacting us may delay the resolution of your issue.</p>
+<h2>Contact</h2><p>Refund questions: <a href="${WA}" target="_blank" rel="noopener">WhatsApp</a> or <a href="${TG}" target="_blank" rel="noopener">Telegram</a>.</p>`);
+
+const delivery = simplePage('Delivery & Support','Delivery & Support', legalIntro('How your software is delivered, how long it takes, and how remote installation and support work.') + `
+<h2>Digital delivery</h2><p>All products are delivered digitally. Nothing is shipped by post. After your payment is confirmed, we send your download/access details and activation guidance through WhatsApp or Telegram.</p>
+<h2>Delivery time</h2><p>Most orders are delivered within a few minutes to a few hours during working hours. In peak periods or for manual verification, delivery may take up to 24 hours. If you have not received anything after 24 hours, contact us immediately.</p>
+<h2>What you receive</h2><ul class="check-list"><li>The software files or access link for the product you ordered.</li><li>Installation and activation instructions.</li><li>Optional remote installation and a short walkthrough.</li></ul>
+<h2>Remote installation</h2><p>We install and configure the software on your PC via TeamViewer or AnyDesk. You keep control of the session at all times and can stop it whenever you want. We never ask for your bank credentials or wallet seed phrase.</p>
+<h2>Requirements</h2><ul class="check-list"><li>A Windows PC that meets the product requirements.</li><li>A stable internet connection for the remote session.</li><li>TeamViewer or AnyDesk installed (we can help you set it up).</li></ul>
+<h2>Support</h2><p>Technical support is included after purchase for installation and usage questions. Contact us with your order details and describe the issue; we answer as quickly as possible during working hours.</p>
+<h2>If delivery fails</h2><p>If a link expires or a file does not work, we resend it or provide an alternative at no extra cost. If we cannot deliver the product at all, you are covered by our <a href="refund.html">Refund Policy</a>.</p>
+<h2>Contact</h2><p>Delivery questions: <a href="${WA}" target="_blank" rel="noopener">WhatsApp</a> or <a href="${TG}" target="_blank" rel="noopener">Telegram</a>.</p>`);
+
 fs.writeFileSync(path.join(root,'terms.html'), terms);
 fs.writeFileSync(path.join(root,'privacy.html'), privacy);
 fs.writeFileSync(path.join(root,'refund.html'), refund);
+fs.writeFileSync(path.join(root,'delivery.html'), delivery);
 console.log('ok');
