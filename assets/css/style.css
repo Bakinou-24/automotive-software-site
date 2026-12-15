@@ -124,8 +124,9 @@ h3{font-size:1.1rem}
 .card h3{font-size:1.08rem;line-height:1.4}
 .card h3 a:hover{color:var(--blue)}
 .card-desc{color:var(--muted);font-size:.92rem;line-height:1.65;min-height:44px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.card-actions{display:flex;gap:10px;margin-top:auto;padding-top:6px;flex-wrap:wrap}
-.card-actions .btn{padding:10px 12px;font-size:.84rem;flex:1;min-width:0;min-height:44px;white-space:normal}
+.card-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto;padding-top:6px}
+.card-actions .btn{padding:9px 10px;font-size:.83rem;min-width:0;min-height:42px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card-actions .btn:nth-child(3){grid-column:1 / -1}
 
 /* price */
 .price-block{margin-top:auto}
@@ -300,7 +301,7 @@ h3{font-size:1.1rem}
   .hero-trust{gap:18px}
   .contact-card{padding:26px}
   .product-hero,.payment-panel,.detail-card,.legal-card{padding:20px}
-  .card-actions{flex-direction:column}
+  .card-actions{grid-template-columns:1fr}
   .float-contact{right:14px;bottom:14px}
   .float-btn{width:52px;height:52px}
   .wallet-row{flex-direction:column}
