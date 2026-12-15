@@ -142,8 +142,7 @@ function productCard(p, prefix=''){
       ${priceBlockSmall(p)}
       <div class="card-actions">
         <a class="btn btn-primary" href="${prefix}products/${p.slug}.html">View details</a>
-        <a class="btn btn-ghost" href="${WA}" target="_blank" rel="noopener">Buy on WhatsApp</a>
-        <a class="btn btn-secondary" href="${esc(payCardHref)}" target="_blank" rel="noopener">Pay now here</a>
+        <a class="btn btn-wa" href="${esc(payCardHref)}" target="_blank" rel="noopener">Pay now here</a>
       </div>
     </div>
   </article>`; }
