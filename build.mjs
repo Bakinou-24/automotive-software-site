@@ -126,7 +126,11 @@ function priceBlockSmall(p){ return `
       </div>
       <div class="price-sub">€${money(p.finalEur)} EUR &nbsp;•&nbsp; ${money(p.finalUsdt)} USDT</div>
     </div>`; }
-function productCard(p, prefix=''){ return `
+function productCard(p, prefix=''){
+  const cardLinks = cfg.payments?.cardLinksBySlug || {};
+  const cardLink = cardLinks[p.slug] || cfg.payments?.card || '';
+  const payCardHref = cardLink || WA;
+  return `
   <article class="card" data-title="${esc(p.title.toLowerCase())}" data-price="${p.finalUsd}" data-category="${esc((p.category||'').toLowerCase())}">
     <a class="card-media" href="${prefix}products/${p.slug}.html">
       <img src="${prefix}${p.image}" alt="${esc(p.imageAlt || p.title)}" loading="lazy">
@@ -140,6 +144,7 @@ function productCard(p, prefix=''){ return `
       <div class="card-actions">
         <a class="btn btn-primary" href="${prefix}products/${p.slug}.html">View details</a>
         <a class="btn btn-ghost" href="${WA}" target="_blank" rel="noopener">Buy on WhatsApp</a>
+        <a class="btn btn-secondary" href="${esc(payCardHref)}" target="_blank" rel="noopener">Pay by card</a>
       </div>
     </div>
   </article>`; }
@@ -234,21 +239,24 @@ ${nav('catalog','../')}
     </div>
   </section>
   ${paymentBlock(p)}
-  <section class="detail-grid">
-    <div class="detail-card">
+  <section class="detail-section">
+    <div class="detail-card detail-card-desc">
+      <div class="eyebrow">Product details</div>
       <h2>Description</h2>
       <p class="detail-text">${desc}</p>
     </div>
-    <div class="detail-card">
-      <h2>Compatibility</h2>
-      ${compat}
-    </div>
-    <div class="detail-card">
-      <h2>What's included</h2>
-      ${incl}
-      <h3 class="subhead">Updates & support</h3>
-      <p class="muted">${esc(p.updates || 'Support included.')}</p>
-      ${p.version ? `<p class="muted"><strong>Version:</strong> ${esc(p.version)}</p>` : ''}
+    <div class="detail-grid">
+      <div class="detail-card">
+        <h2>Compatibility</h2>
+        ${compat}
+      </div>
+      <div class="detail-card">
+        <h2>What's included</h2>
+        ${incl}
+        <h3 class="subhead">Updates & support</h3>
+        <p class="muted">${esc(p.updates || 'Support included.')}</p>
+        ${p.version ? `<p class="muted"><strong>Version:</strong> ${esc(p.version)}</p>` : ''}
+      </div>
     </div>
   </section>
   <section class="section">

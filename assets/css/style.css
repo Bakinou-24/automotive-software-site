@@ -117,7 +117,7 @@ h3{font-size:1.1rem}
 .card-media{display:block;position:relative;background:#f3f6fa;aspect-ratio:1/1;overflow:hidden}
 .card-media img{width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
 .card:hover .card-media img{transform:scale(1.02)}
-.card-badge{position:absolute;top:14px;left:14px;background:var(--navy);color:#fff;font-size:.78rem;font-weight:800;padding:7px 10px;border-radius:8px}
+.card-badge{position:absolute;top:14px;left:14px;background:#1f8a5b;color:#fff;font-size:.78rem;font-weight:800;padding:7px 10px;border-radius:8px}
 .card-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
 .card-tag{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#5b7ea8}
 .card h3{font-size:1.08rem;line-height:1.4}
@@ -132,7 +132,7 @@ h3{font-size:1.1rem}
 .price-now{font-size:1.45rem;font-weight:800;color:var(--navy)}
 .price-now small{font-size:.8rem;font-weight:700;color:var(--muted)}
 .price-was{font-size:1rem;color:#8a97a8;text-decoration:line-through}
-.discount-badge{background:#e8f1ff;color:#1f5fc7;font-size:.75rem;font-weight:800;padding:5px 8px;border-radius:7px}
+.discount-badge{background:#e7f7ee;color:#1f8a5b;font-size:.75rem;font-weight:800;padding:5px 8px;border-radius:7px}
 .price-sub{margin-top:6px;color:var(--muted);font-size:.86rem;font-weight:500}
 .price-sub .dot{margin:0 6px}
 .price-block.small .price-now{font-size:1.2rem}
@@ -254,10 +254,14 @@ h3{font-size:1.1rem}
 .order-total-sub{margin-top:6px;color:var(--muted);font-size:.88rem}
 
 /* detail grid */
-.detail-grid{max-width:1240px;margin:28px auto 0;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:22px}
+.detail-section{max-width:1240px;margin:28px auto 0}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
 .detail-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
 .detail-card h2{font-size:1.35rem;margin-bottom:16px}
 .detail-text{color:#42566d;line-height:1.85;white-space:normal}
+.detail-card-desc{text-align:center;padding:34px 40px}
+.detail-card-desc .eyebrow{display:block;margin-bottom:10px}
+.detail-card-desc .detail-text{max-width:920px;margin:0 auto;text-align:center}
 .muted{color:var(--muted);line-height:1.75}
 .subhead{margin-top:20px;margin-bottom:10px;font-size:1rem}
 
@@ -300,3 +304,5 @@ h3{font-size:1.1rem}
   .float-btn{width:52px;height:52px}
   .wallet-row{flex-direction:column}
 }
+
+

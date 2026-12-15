@@ -114,21 +114,24 @@
       </div>
     </div>
   </section>
-  <section class="detail-grid">
-    <div class="detail-card">
+  <section class="detail-section">
+    <div class="detail-card detail-card-desc">
+      <div class="eyebrow">Product details</div>
       <h2>Description</h2>
       <p class="detail-text">DASHTOYLEX — Full Customer Guide (Toyota / Lexus DTC OFF + Pass-Code + workshop tools) Made by Airbag Tool ================================================== What is DashToylex? ================================================== DashToylex is a professional Windows workshop program for: 1) Toyota / Lexus dashboard DTC OFF (hide / disable module errors on the cluster screen) 2) TIS / Techstream Pass-Code helper (seed → pass-code workflow) 3) Mazda / Ford FORScan As-Built editor 4) Ford Radio Code calculator (M &amp; V series) 5) Toyota diagnostic software download helper One license is tied to your PC ID. ================================================== What does Toyota / Lexus “DTC OFF” mean? ================================================== On many Toyota and Lexus cars, if a module is removed, broken, or missing (for example PCS, Front Camera, BSM, radar, parking support, headlight module, etc.), the instrument cluster (dashboard) shows: - warning lights - error messages - “check system” / assist system errors - continuous faults on the dash screen DTC OFF in DashToylex means: We patch the dashboard EEPROM dump, so the cluster stops showing those module errors on the screen, even when those modules are removed or not connected. It is not a full car “delete all ECU errors forever” tool by itself. It is specifically for cluster / dashboard EEPROM jobs where the dash keeps alarming because modules were deleted or are absent. This is commonly used when: - modules were removed from the car - you use a CAN blocker - you convert / swap a cluster - you want a clean dash screen after module delete ================================================== EEPROM types supported ================================================== Button in app | EEPROM chip | Dump size | Same function -----------------------|-------------|-------------|---------------- 93C66 DTC OFF | 93C66 | 512 bytes | V1 V1 | 93C66 | 512 bytes | same as 93C66 93C86 DTC OFF | 93C86 | 2048 bytes | V2 V2 | 93C86 | 2048 bytes | same as 93C86 So: - If cluster EEPROM is 93C66 → use 93C66 or V1 - If cluster EEPROM is 93C86 → use 93C86 or V2 Wrong dump size = file rejected (app checks exact size). ================================================== Which Toyota / Lexus dashboards? ================================================== DashToylex DTC OFF is for Toyota &amp; Lexus instrument clusters that use 93C66 or 93C86 EEPROM. These chips are widely used on many Toyota / Lexus clusters (especially older and mid-generation dashboards read/written by EEPROM programmers such as Orange-5, VVDI Prog, Xhorse, and similar bench tools). Common coverage style (by EEPROM, not only by one model name): Toyota (examples where 93C66 / 93C86 clusters are often found): - Corolla / Auris - Camry - RAV4 - Highlander - Land Cruiser / Prado - Hilux - Yaris / Vitz - Avalon - Sienna - Tacoma / Tundra (many years) - Other Toyota clusters using 93C66 (512B) or 93C86 (2048B) Lexus (examples): - IS / ES / GS / LS - RX / NX / GX / LX - CT and other Lexus clusters using 93C66 / 93C86 Important: Final compatibility is decided by the EEPROM type on the cluster board (93C66 or 93C86) and a correct dump. Always read the chip marking on the dashboard PCB before patching. ================================================== What the customer can do (DTC OFF process) ================================================== 1. Remove dashboard from vehicle 2. Read EEPROM dump (93C66 = 512 bytes or 93C86 = 2048 bytes) 3. Open DashToylex → choose correct button (93C66 / V1 or 93C86 / V2) 4. Read the software warning and confirm 5. Select original .bin dump 6. App patches bytes and saves DTCOFF.bin 7. Write DTCOFF.bin back to the EEPROM 8. Do required extra corrections if needed (example: headlight error finishing steps after write) 9. Before installing dash to car: remove unnecessary modules if required (PCS, Front Camera, BSM, etc.) 10. Install CAN blocker (AliExpress / Chinese CAN filter style) after writing modified file 11. Then connect dashboard to vehicle and test ================================================== Critical warning (must tell every customer) ================================================== After DTC OFF: - Remove unnecessary modules (PCS, Front Camera, BSM, etc.) before connecting dash to car - Do not connect dash before file modification is complete - If dash is connected with wrong/deleted module (PP) file state, modification may fail and dash can revert - For headlight error correction, finish required steps after writing file - After writing modified file, install a CAN blocker - Follow steps carefully to avoid software errors / dash returning to original state ================================================== Toyota Pass-Code (TIS / Techstream) — what it is ================================================== When programming keys / immobilizer / Smart Code Reset on Toyota / Lexus with Techstream, the software shows a Seed-Number: - 6 digits, or - 96 characters To continue, Techstream asks for a 6-digit Pass-Code. In DashToylex → TIS Pass Calculator the customer can: - paste Seed-Number - press Calculate - get Pass-Code in the app - copy pass-code back to Techstream This is for Techstream immobilizer / key / smart reset pass-code workflow. Also available in DashToylex: - Toyota Diag Soft button (Techstream package download helper + RAR password info) ================================================== Mazda / Ford Editor — what customers can do ================================================== FORScan As-Built coding tool: - paste FORScan line (example 726G1G1000000002F) - parse bits - enable/disable options - auto recalculate checksum - copy new line back to FORScan Modules: 726, 706, 720, 7B7, 731, 737, 7C3, 7A7, 7D5 Features guide includes: Auto Door Lock, i-Stop, Keyless, BSM, Cruise, LDWS, LAS/LKA, HBC, SCBS, MRCC, Power Liftgate, Rear Fog, TSR, TJA/CTS, seat heating, and many more SkyActiv-style options. Common cars: Mazda2/3/6, CX-3/CX-30/CX-5/CX-8/CX-9, MX-5 (SkyActiv era approx. 2012–2024+), plus compatible Ford/FORScan jobs where those As-Built lines exist. ================================================== Ford Radio Code ================================================== Unlock Ford radios with M-series and V-series serial numbers (example V123456 / M033125). Calculate code in-app and enter it on the radio. ================================================== Full tool list customers get ================================================== 1. 93C66 DTC OFF / V1 — Toyota/Lexus cluster patch (512B) 2. 93C86 DTC OFF / V2 — Toyota/Lexus cluster patch (2048B) 3. TIS Pass Calculator — seed/pass-code helper for Techstream 4. Toyota Diag Soft — Techstream download helper 5. Mazda / Ford Editor — FORScan As-Built bit editor + auto checksum 6. Ford Radio Code — M &amp; V series radio unlock codes 7. Nissan button (configurable patch map) 8. PC license system (license.key) Mileage rewrite buttons are locked / not included. ================================================== Short sales summary ================================================== DashToylex gives you: - Toyota / Lexus dashboard DTC OFF for 93C66 &amp; 93C86 (errors/modules off from dash screen) - Techstream Pass-Code helper - Mazda/Ford coding editor - Ford radio codes - One Windows app + PC license Best for: airbag/cluster technicians, auto electricians, locksmiths, dashboard repair shops.</p>
     </div>
-    <div class="detail-card">
-      <h2>Compatibility</h2>
-      <ul class="check-list"><li>win10 / win11</li></ul>
-    </div>
-    <div class="detail-card">
-      <h2>What's included</h2>
-      <ul class="check-list"><li>free update</li></ul>
-      <h3 class="subhead">Updates & support</h3>
-      <p class="muted">Support included.</p>
-      <p class="muted"><strong>Version:</strong> 5.0</p>
+    <div class="detail-grid">
+      <div class="detail-card">
+        <h2>Compatibility</h2>
+        <ul class="check-list"><li>win10 / win11</li></ul>
+      </div>
+      <div class="detail-card">
+        <h2>What's included</h2>
+        <ul class="check-list"><li>free update</li></ul>
+        <h3 class="subhead">Updates & support</h3>
+        <p class="muted">Support included.</p>
+        <p class="muted"><strong>Version:</strong> 5.0</p>
+      </div>
     </div>
   </section>
   <section class="section">
@@ -162,6 +165,7 @@
       <div class="card-actions">
         <a class="btn btn-primary" href="../products/hptuners-converters-offline-files-editor-2026.html">View details</a>
         <a class="btn btn-ghost" href="https://wa.me/message/WT6UZTLFOUE5E1" target="_blank" rel="noopener">Buy on WhatsApp</a>
+        <a class="btn btn-secondary" href="https://api.norpo.io/pay/inv_907cfc455e" target="_blank" rel="noopener">Pay by card</a>
       </div>
     </div>
   </article>
@@ -187,6 +191,7 @@
       <div class="card-actions">
         <a class="btn btn-primary" href="../products/software-tools-for-gpec2-2a-3-4lm-ecu-s-to-perform-obd-unlock-patch.html">View details</a>
         <a class="btn btn-ghost" href="https://wa.me/message/WT6UZTLFOUE5E1" target="_blank" rel="noopener">Buy on WhatsApp</a>
+        <a class="btn btn-secondary" href="https://api.norpo.io/pay/inv_907cfc455e" target="_blank" rel="noopener">Pay by card</a>
       </div>
     </div>
   </article>
@@ -212,6 +217,7 @@
       <div class="card-actions">
         <a class="btn btn-primary" href="../products/tesla-16v-battery-repair-tool.html">View details</a>
         <a class="btn btn-ghost" href="https://wa.me/message/WT6UZTLFOUE5E1" target="_blank" rel="noopener">Buy on WhatsApp</a>
+        <a class="btn btn-secondary" href="https://api.norpo.io/pay/inv_907cfc455e" target="_blank" rel="noopener">Pay by card</a>
       </div>
     </div>
   </article>
@@ -237,6 +243,7 @@
       <div class="card-actions">
         <a class="btn btn-primary" href="../products/simos-ecu-patcher-for-pcr2-1-simos-10-and-simos-11-immo-off.html">View details</a>
         <a class="btn btn-ghost" href="https://wa.me/message/WT6UZTLFOUE5E1" target="_blank" rel="noopener">Buy on WhatsApp</a>
+        <a class="btn btn-secondary" href="https://api.norpo.io/pay/inv_907cfc455e" target="_blank" rel="noopener">Pay by card</a>
       </div>
     </div>
   </article>
