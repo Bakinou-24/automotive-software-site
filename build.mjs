@@ -163,7 +163,6 @@ function paymentBlock(p){
       <div class="order-total">
         <span>Order total</span>
         <strong>$${money(p.finalUsd)} <small>USD</small></strong>
-        <div class="order-total-sub">€${money(p.finalEur)} EUR • ${money(p.finalUsdt)} USDT</div>
       </div>
     </div>
     <div class="payment-grid">
