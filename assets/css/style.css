@@ -156,7 +156,10 @@ h3{font-size:1.1rem}
 .step p{color:var(--muted);font-size:.93rem;line-height:1.7;margin:8px 0 0}
 
 /* payment */
-.payment-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.payment-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.payment-grid > .pay-card:first-child{grid-column:1 / -1}
+.payment-grid-home{grid-template-columns:repeat(3,1fr)}
+.payment-grid-home > .pay-card:first-child{grid-column:auto}
 .payment-grid-home .pay-card{min-height:180px}
 .pay-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 4px 14px rgba(11,31,58,.04)}
 .pay-card-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
