@@ -49,7 +49,6 @@
         <span class="price-was">$96.12</span>
         <span class="discount-badge">-35%</span>
       </div>
-      <div class="price-sub"><span>€57.85 EUR</span><span class="dot">•</span><span>62.48 USDT</span></div>
     </div>
       <div class="product-cta">
         <a class="btn btn-primary" href="#buy">Buy now</a>
@@ -80,19 +79,29 @@
     <div class="payment-grid">
       <div class="pay-card">
         <div class="pay-card-head"><span class="pay-icon usdt">₮</span><div><h3>USDT (Crypto)</h3><p>Send USDT on TRC20 or ERC20 network.</p></div></div>
-        <div class="wallet"><label>TRC20 address</label><div class="wallet-row"><code>TAQkmSUh9RWrJoXCq8vCxQyXdJArWZsAiZ</code><button class="copy-btn" data-copy="TAQkmSUh9RWrJoXCq8vCxQyXdJArWZsAiZ" onclick="copyText(this)">Copy</button></div></div>
-        <div class="wallet"><label>ERC20 address</label><div class="wallet-row"><code>0xCbd7DbEA98aDfD8962255b1bd38f80b04348FdD1</code><button class="copy-btn" data-copy="0xCbd7DbEA98aDfD8962255b1bd38f80b04348FdD1" onclick="copyText(this)">Copy</button></div></div>
+        <div class="usdt-qr-grid">
+          <div class="usdt-qr">
+            <div class="usdt-qr-label">TRC20</div>
+            <img class="usdt-qr-img" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=TAQkmSUh9RWrJoXCq8vCxQyXdJArWZsAiZ" alt="TRC20 USDT QR code" loading="lazy">
+            <div class="wallet-row"><code>TAQkmSUh9RWrJoXCq8vCxQyXdJArWZsAiZ</code><button class="copy-btn" data-copy="TAQkmSUh9RWrJoXCq8vCxQyXdJArWZsAiZ" onclick="copyText(this)">Copy</button></div>
+          </div>
+          <div class="usdt-qr">
+            <div class="usdt-qr-label">ERC20</div>
+            <img class="usdt-qr-img" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=0xCbd7DbEA98aDfD8962255b1bd38f80b04348FdD1" alt="ERC20 USDT QR code" loading="lazy">
+            <div class="wallet-row"><code>0xCbd7DbEA98aDfD8962255b1bd38f80b04348FdD1</code><button class="copy-btn" data-copy="0xCbd7DbEA98aDfD8962255b1bd38f80b04348FdD1" onclick="copyText(this)">Copy</button></div>
+          </div>
+        </div>
         <p class="pay-note">Amount to send: <strong>62.48 USDT</strong>. After payment, share your transaction ID on WhatsApp or Telegram.</p>
       </div>
       <div class="pay-card">
-        <div class="pay-card-head"><span class="pay-icon cardic">💳</span><div><h3>Visa / Mastercard</h3><p>Pay by card securely.</p></div></div>
-        <a class="btn btn-primary btn-full" href="https://api.norpo.io/pay/inv_907cfc455e" target="_blank" rel="noopener">Pay by card</a>
+        <div class="pay-card-head"><span class="pay-icon cardic">💳</span><div><h3>Visa / Mastercard</h3><p>Pay securely with card.</p></div></div>
+        <a class="btn btn-primary btn-full" href="https://api.norpo.io/pay/inv_907cfc455e" target="_blank" rel="noopener">Pay now here</a>
         <div class="or-line"><span>or</span></div>
         <a class="btn btn-secondary btn-full" href="https://t.me/AutomotivesoftwareSolutions" target="_blank" rel="noopener">Request card payment via Telegram</a>
       </div>
       <div class="pay-card">
         <div class="pay-card-head"><span class="pay-icon pp">P</span><div><h3>PayPal</h3><p>Pay with your PayPal account.</p></div></div>
-        <button class="btn btn-muted btn-full" disabled>PayPal — coming soon</button><p class="pay-note">PayPal will be available soon. For now, please use USDT or contact us for another option.</p>
+        <button class="btn btn-muted btn-full" disabled>PayPal — available on request</button><p class="pay-note">Contact us on WhatsApp or Telegram to get a PayPal payment option.</p>
         <div class="or-line"><span>quick contact</span></div>
         <div class="quick-contact">
           <a class="btn btn-wa btn-full" href="https://wa.me/message/WT6UZTLFOUE5E1" target="_blank" rel="noopener">Order on WhatsApp</a>
@@ -105,7 +114,7 @@
         <h3>Quick order message</h3>
         <p>Copy this message and send it to us on WhatsApp or Telegram.</p>
       </div>
-      <textarea id="orderMsg" class="order-msg" readonly>Hello Automotive Software, I would like to buy: GM BCM Flasher for Chevrolet and Holden vehicles. Price: $62.48 USD / €57.85 EUR / 62.48 USDT. Please send me payment details and next steps.</textarea>
+      <textarea id="orderMsg" class="order-msg" readonly>Hello Automotive Software, I would like to buy: GM BCM Flasher for Chevrolet and Holden vehicles. Please send me payment details and next steps.</textarea>
       <div class="order-box-actions">
         <button class="btn btn-secondary" onclick="copyOrderMsg()">Copy message</button>
         <a class="btn btn-wa" href="https://wa.me/message/WT6UZTLFOUE5E1" target="_blank" rel="noopener">Open WhatsApp</a>
@@ -159,12 +168,11 @@
         <span class="price-was">$162.00</span>
         <span class="discount-badge">-35%</span>
       </div>
-      <div class="price-sub">€97.50 EUR &nbsp;•&nbsp; 105.30 USDT</div>
     </div>
       <div class="card-actions">
         <a class="btn btn-primary" href="../products/hptuners-converters-offline-files-editor-2026.html">View details</a>
         <a class="btn btn-ghost" href="https://wa.me/message/WT6UZTLFOUE5E1" target="_blank" rel="noopener">Buy on WhatsApp</a>
-        <a class="btn btn-secondary" href="https://api.norpo.io/pay/inv_907cfc455e" target="_blank" rel="noopener">Pay by card</a>
+        <a class="btn btn-secondary" href="https://api.norpo.io/pay/inv_907cfc455e" target="_blank" rel="noopener">Pay now here</a>
       </div>
     </div>
   </article>
@@ -185,12 +193,11 @@
         <span class="price-was">$129.60</span>
         <span class="discount-badge">-35%</span>
       </div>
-      <div class="price-sub">€78.00 EUR &nbsp;•&nbsp; 84.24 USDT</div>
     </div>
       <div class="card-actions">
         <a class="btn btn-primary" href="../products/software-tools-for-gpec2-2a-3-4lm-ecu-s-to-perform-obd-unlock-patch.html">View details</a>
         <a class="btn btn-ghost" href="https://wa.me/message/WT6UZTLFOUE5E1" target="_blank" rel="noopener">Buy on WhatsApp</a>
-        <a class="btn btn-secondary" href="https://api.norpo.io/pay/inv_907cfc455e" target="_blank" rel="noopener">Pay by card</a>
+        <a class="btn btn-secondary" href="https://api.norpo.io/pay/inv_907cfc455e" target="_blank" rel="noopener">Pay now here</a>
       </div>
     </div>
   </article>
@@ -211,12 +218,11 @@
         <span class="price-was">$129.60</span>
         <span class="discount-badge">-35%</span>
       </div>
-      <div class="price-sub">€78.00 EUR &nbsp;•&nbsp; 84.24 USDT</div>
     </div>
       <div class="card-actions">
         <a class="btn btn-primary" href="../products/tesla-16v-battery-repair-tool.html">View details</a>
         <a class="btn btn-ghost" href="https://wa.me/message/WT6UZTLFOUE5E1" target="_blank" rel="noopener">Buy on WhatsApp</a>
-        <a class="btn btn-secondary" href="https://api.norpo.io/pay/inv_907cfc455e" target="_blank" rel="noopener">Pay by card</a>
+        <a class="btn btn-secondary" href="https://api.norpo.io/pay/inv_907cfc455e" target="_blank" rel="noopener">Pay now here</a>
       </div>
     </div>
   </article>
@@ -237,12 +243,11 @@
         <span class="price-was">$91.80</span>
         <span class="discount-badge">-35%</span>
       </div>
-      <div class="price-sub">€55.25 EUR &nbsp;•&nbsp; 59.67 USDT</div>
     </div>
       <div class="card-actions">
         <a class="btn btn-primary" href="../products/simos-ecu-patcher-for-pcr2-1-simos-10-and-simos-11-immo-off.html">View details</a>
         <a class="btn btn-ghost" href="https://wa.me/message/WT6UZTLFOUE5E1" target="_blank" rel="noopener">Buy on WhatsApp</a>
-        <a class="btn btn-secondary" href="https://api.norpo.io/pay/inv_907cfc455e" target="_blank" rel="noopener">Pay by card</a>
+        <a class="btn btn-secondary" href="https://api.norpo.io/pay/inv_907cfc455e" target="_blank" rel="noopener">Pay now here</a>
       </div>
     </div>
   </article>
@@ -292,7 +297,7 @@
   </div>
   <div class="footer-bottom">
     <span>© 2026 Automotive Software. All rights reserved.</span>
-    <span>Payments: USDT (TRC20/ERC20) • Visa/Mastercard • PayPal (coming soon)</span>
+    <span>Payments: USDT (TRC20/ERC20) • Visa/Mastercard • PayPal</span>
   </div>
 </footer>
 <div class="float-contact">

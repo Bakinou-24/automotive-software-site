@@ -42,8 +42,7 @@ function filterProducts(){
     card.style.display = match ? '' : 'none';
     if(match) visible++;
   });
-  const count = document.getElementById('productCount');
-  if(count) count.textContent = visible + ' products';
+
   const no = document.getElementById('noResults');
   if(no) no.style.display = visible === 0 ? 'block' : 'none';
 }

@@ -20,7 +20,7 @@ function enrich(p){
   return {...p,discount,originalEur,finalEur,originalUsd,finalUsd,finalUsdt:finalUsd};
 }
 const items=products.map(enrich);
-function orderMessage(p){ return `Hello Automotive Software, I would like to buy: ${p.title}. Price: $${money(p.finalUsd)} USD / €${money(p.finalEur)} EUR / ${money(p.finalUsdt)} USDT. Please send me payment details and next steps.`; }
+function orderMessage(p){ return `Hello Automotive Software, I would like to buy: ${p.title}. Please send me payment details and next steps.`; }
 function head(title, desc, prefix=''){ return `<!doctype html>
 <html lang="en">
 <head>
@@ -95,7 +95,7 @@ function footer(prefix=''){ return `
   </div>
   <div class="footer-bottom">
     <span>© 2026 Automotive Software. All rights reserved.</span>
-    <span>Payments: USDT (TRC20/ERC20) • Visa/Mastercard • PayPal (coming soon)</span>
+    <span>Payments: USDT (TRC20/ERC20) • Visa/Mastercard • PayPal</span>
   </div>
 </footer>
 <div class="float-contact">
@@ -114,7 +114,6 @@ function priceBlock(p){ return `
         <span class="price-was">$${money(p.originalUsd)}</span>
         <span class="discount-badge">-${p.discount}%</span>
       </div>
-      <div class="price-sub"><span>€${money(p.finalEur)} EUR</span><span class="dot">•</span><span>${money(p.finalUsdt)} USDT</span></div>
     </div>`; }
 function priceBlockSmall(p){ return `
     <div class="price-block small">
@@ -123,7 +122,6 @@ function priceBlockSmall(p){ return `
         <span class="price-was">$${money(p.originalUsd)}</span>
         <span class="discount-badge">-${p.discount}%</span>
       </div>
-      <div class="price-sub">€${money(p.finalEur)} EUR &nbsp;•&nbsp; ${money(p.finalUsdt)} USDT</div>
     </div>`; }
 function productCard(p, prefix=''){
   const cardLinks = cfg.payments?.cardLinksBySlug || {};
@@ -143,7 +141,7 @@ function productCard(p, prefix=''){
       <div class="card-actions">
         <a class="btn btn-primary" href="${prefix}products/${p.slug}.html">View details</a>
         <a class="btn btn-ghost" href="${WA}" target="_blank" rel="noopener">Buy on WhatsApp</a>
-        <a class="btn btn-secondary" href="${esc(payCardHref)}" target="_blank" rel="noopener">Pay by card</a>
+        <a class="btn btn-secondary" href="${esc(payCardHref)}" target="_blank" rel="noopener">Pay now here</a>
       </div>
     </div>
   </article>`; }
@@ -171,19 +169,29 @@ function paymentBlock(p){
     <div class="payment-grid">
       <div class="pay-card">
         <div class="pay-card-head"><span class="pay-icon usdt">₮</span><div><h3>USDT (Crypto)</h3><p>Send USDT on TRC20 or ERC20 network.</p></div></div>
-        <div class="wallet"><label>TRC20 address</label><div class="wallet-row"><code>${esc(trc20)}</code><button class="copy-btn" data-copy="${esc(trc20)}" onclick="copyText(this)">Copy</button></div></div>
-        <div class="wallet"><label>ERC20 address</label><div class="wallet-row"><code>${esc(erc20)}</code><button class="copy-btn" data-copy="${esc(erc20)}" onclick="copyText(this)">Copy</button></div></div>
+        <div class="usdt-qr-grid">
+          <div class="usdt-qr">
+            <div class="usdt-qr-label">TRC20</div>
+            <img class="usdt-qr-img" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(trc20)}" alt="TRC20 USDT QR code" loading="lazy">
+            <div class="wallet-row"><code>${esc(trc20)}</code><button class="copy-btn" data-copy="${esc(trc20)}" onclick="copyText(this)">Copy</button></div>
+          </div>
+          <div class="usdt-qr">
+            <div class="usdt-qr-label">ERC20</div>
+            <img class="usdt-qr-img" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(erc20)}" alt="ERC20 USDT QR code" loading="lazy">
+            <div class="wallet-row"><code>${esc(erc20)}</code><button class="copy-btn" data-copy="${esc(erc20)}" onclick="copyText(this)">Copy</button></div>
+          </div>
+        </div>
         <p class="pay-note">Amount to send: <strong>${money(p.finalUsdt)} USDT</strong>. After payment, share your transaction ID on WhatsApp or Telegram.</p>
       </div>
       <div class="pay-card">
-        <div class="pay-card-head"><span class="pay-icon cardic">💳</span><div><h3>Visa / Mastercard</h3><p>Pay by card securely.</p></div></div>
-        ${cardLink ? `<a class="btn btn-primary btn-full" href="${esc(cardLink)}" target="_blank" rel="noopener">Pay by card</a>` : `<a class="btn btn-primary btn-full" href="${WA}" target="_blank" rel="noopener">Pay by card via WhatsApp</a><p class="pay-note">Card payment is arranged manually for now. Click to contact us on WhatsApp and we will send you a secure card payment link or invoice.</p>`}
+        <div class="pay-card-head"><span class="pay-icon cardic">💳</span><div><h3>Visa / Mastercard</h3><p>Pay securely with card.</p></div></div>
+        ${cardLink ? `<a class="btn btn-primary btn-full" href="${esc(cardLink)}" target="_blank" rel="noopener">Pay now here</a>` : `<a class="btn btn-primary btn-full" href="${WA}" target="_blank" rel="noopener">Request card payment via WhatsApp</a><p class="pay-note">Card payment is arranged manually for now. Click to contact us on WhatsApp and we will send you a secure card payment link or invoice.</p>`}
         <div class="or-line"><span>or</span></div>
         <a class="btn btn-secondary btn-full" href="${TG}" target="_blank" rel="noopener">Request card payment via Telegram</a>
       </div>
       <div class="pay-card">
         <div class="pay-card-head"><span class="pay-icon pp">P</span><div><h3>PayPal</h3><p>Pay with your PayPal account.</p></div></div>
-        ${paypal ? `<a class="btn btn-primary btn-full" href="${esc(paypal)}" target="_blank" rel="noopener">Pay with PayPal</a>` : `<button class="btn btn-muted btn-full" disabled>PayPal — coming soon</button><p class="pay-note">PayPal will be available soon. For now, please use USDT or contact us for another option.</p>`}
+        ${paypal ? `<a class="btn btn-primary btn-full" href="${esc(paypal)}" target="_blank" rel="noopener">Pay with PayPal</a>` : `<button class="btn btn-muted btn-full" disabled>PayPal — available on request</button><p class="pay-note">Contact us on WhatsApp or Telegram to get a PayPal payment option.</p>`}
         <div class="or-line"><span>quick contact</span></div>
         <div class="quick-contact">
           <a class="btn btn-wa btn-full" href="${WA}" target="_blank" rel="noopener">Order on WhatsApp</a>
@@ -314,7 +322,7 @@ ${nav('home','')}
   </section>
   <section class="strip">
     <div class="strip-item"><span class="strip-icon">⚡</span><div><strong>Fast delivery</strong><p>Get access after payment confirmation</p></div></div>
-    <div class="strip-item"><span class="strip-icon">🔒</span><div><strong>Secure payments</strong><p>USDT, Visa/Mastercard, PayPal (soon)</p></div></div>
+    <div class="strip-item"><span class="strip-icon">🔒</span><div><strong>Secure payments</strong><p>USDT, Visa/Mastercard, PayPal</p></div></div>
     <div class="strip-item"><span class="strip-icon">🛠️</span><div><strong>Remote support</strong><p>Installation via TeamViewer / AnyDesk</p></div></div>
     <div class="strip-item"><span class="strip-icon">🌍</span><div><strong>Worldwide service</strong><p>Support for workshops and technicians</p></div></div>
   </section>
@@ -325,7 +333,7 @@ ${nav('home','')}
         <h2>Our software</h2>
         <p>Choose your software and start working like a professional. <strong>Special discounts applied</strong> (20%–35% off).</p>
       </div>
-      <div class="catalog-meta"><span class="count-pill" id="productCount">${items.length} products</span></div>
+      <div class="catalog-meta"></div>
     </div>
     <div class="catalog-tools">
       <input id="searchInput" class="search-input" type="search" placeholder="Search software..." oninput="filterProducts()">
@@ -387,7 +395,7 @@ ${nav('home','')}
     <div class="payment-grid payment-grid-home">
       <div class="pay-card"><div class="pay-card-head"><span class="pay-icon usdt">₮</span><div><h3>USDT</h3><p>TRC20 & ERC20 supported</p></div></div><p class="muted">Fast crypto payment. Wallet addresses are shown on each product page at checkout.</p></div>
       <div class="pay-card"><div class="pay-card-head"><span class="pay-icon cardic">💳</span><div><h3>Visa / Mastercard</h3><p>Card payment available</p></div></div><p class="muted">Contact us on WhatsApp or Telegram and we'll provide a secure card payment option.</p></div>
-      <div class="pay-card"><div class="pay-card-head"><span class="pay-icon pp">P</span><div><h3>PayPal</h3><p>Coming soon</p></div></div><p class="muted">PayPal will be available soon. In the meantime, use USDT or contact us for alternatives.</p></div>
+      <div class="pay-card"><div class="pay-card-head"><span class="pay-icon pp">P</span><div><h3>PayPal</h3><p>Available on request</p></div></div><p class="muted">Contact us on WhatsApp or Telegram to get a PayPal payment option.</p></div>
     </div>
   </section>
   <section class="section" id="faq">
@@ -398,7 +406,7 @@ ${nav('home','')}
     <div class="faq">
       <details class="faq-item"><summary>How do I receive the software?</summary><p>After your payment is confirmed, we send you the download/access details and guide you through installation. We can also install it remotely for you.</p></details>
       <details class="faq-item"><summary>Do you offer remote installation?</summary><p>Yes. We offer remote software installation and technical support via TeamViewer or AnyDesk.</p></details>
-      <details class="faq-item"><summary>Which payment methods do you accept?</summary><p>We accept USDT (TRC20 and ERC20). Visa/Mastercard payment is available on request via WhatsApp/Telegram. PayPal will be available soon.</p></details>
+      <details class="faq-item"><summary>Which payment methods do you accept?</summary><p>We accept USDT (TRC20 and ERC20). Visa/Mastercard and PayPal are available on request via WhatsApp/Telegram.</p></details>
       <details class="faq-item"><summary>How do I pay with USDT?</summary><p>Open the product page, copy the TRC20 or ERC20 wallet address, send the exact USDT amount, then contact us with your transaction ID and product name.</p></details>
       <details class="faq-item"><summary>Can you help me choose the right software?</summary><p>Yes. Contact us on WhatsApp or Telegram and tell us your vehicle/ECU/task. We'll recommend the right tool.</p></details>
     </div>
