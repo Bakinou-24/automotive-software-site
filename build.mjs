@@ -184,7 +184,7 @@ function paymentBlock(p){
       </div>
       <div class="pay-card">
         <div class="pay-card-head"><span class="pay-icon cardic">💳</span><div><h3>Visa / Mastercard</h3><p>Pay securely with card.</p></div></div>
-        ${cardLink ? `<a class="btn btn-primary btn-full" href="${esc(cardLink)}" target="_blank" rel="noopener">Pay now here</a>` : `<a class="btn btn-primary btn-full" href="${WA}" target="_blank" rel="noopener">Request card payment via WhatsApp</a><p class="pay-note">Card payment is arranged manually for now. Click to contact us on WhatsApp and we will send you a secure card payment link or invoice.</p>`}
+        ${cardLink ? `<a class="btn btn-primary btn-full" href="${esc(cardLink)}" target="_blank" rel="noopener">Pay with Card</a>` : `<a class="btn btn-primary btn-full" href="${WA}" target="_blank" rel="noopener">Request card payment via WhatsApp</a><p class="pay-note">Card payment is arranged manually for now. Click to contact us on WhatsApp and we will send you a secure card payment link or invoice.</p>`}
         <div class="or-line"><span>or</span></div>
         <a class="btn btn-secondary btn-full" href="${TG}" target="_blank" rel="noopener">Request card payment via Telegram</a>
       </div>
